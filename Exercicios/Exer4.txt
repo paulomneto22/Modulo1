@@ -1,0 +1,13 @@
+﻿int quantidadeSalgadinho = 2;
+double precoSalgadinho = 3.50;
+
+int quantidadeRefrigerante = 1;
+double precoRefrigerante = 4.00;
+
+double custoTotalSalgadinho = quantidadeSalgadinho * precoSalgadinho;
+double custoTotalRefrigerante = quantidadeRefrigerante * precoRefrigerante;
+double custotal = custoTotalSalgadinho + custoTotalRefrigerante;
+
+Console.WriteLine($"Custo total dos salgadinhos: R$ {custoTotalSalgadinho}");
+Console.WriteLine($"Custo total do refrigerante: R$ {custoTotalRefrigerante}");
+Console.WriteLine($"Custo total da compra: R$ {custotal}");

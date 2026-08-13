@@ -1,0 +1,21 @@
+﻿int idadeParticipante = 17;
+bool temAutorizacaoPais = false;
+bool jaJogouAntes = false;
+
+bool maiorOuIgual16 = idadeParticipante >= 16;
+bool exatamente17 = idadeParticipante == 17;
+
+Console.WriteLine($"idade: {idadeParticipante}");
+Console.WriteLine($"tem Autorizacao Pais: {temAutorizacaoPais}");
+Console.WriteLine($"Ja jogou antes: {jaJogouAntes}");
+
+Console.WriteLine();
+
+bool podeJogar1 = maiorOuIgual16 && temAutorizacaoPais;
+bool podeJogar2 = maiorOuIgual16 || jaJogouAntes;
+bool naoPodeJogar = !temAutorizacaoPais;
+
+Console.WriteLine();
+Console.WriteLine($"Pode jogar 1 (idade >= E autorização)? {podeJogar1}");
+Console.WriteLine($"Pode jogar 2 (idade >= 16 OU já jogou)? {podeJogar2}");
+Console.WriteLine($"Não pode jogar (NÃO tem autorização)? {naoPodeJogar}");
