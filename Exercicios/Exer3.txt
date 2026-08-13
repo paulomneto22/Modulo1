@@ -1,0 +1,11 @@
+﻿string Nome = "Joao Programador";
+string email = "joao.pro@gmail.com";
+int anoNascimento = 2000;
+bool estaDisponivel = true;
+
+int idade = 2026 - anoNascimento;
+
+Console.WriteLine($"Nome: {Nome}");
+Console.WriteLine($"Email: {email}");
+Console.WriteLine($"idade: {idade}");
+Console.WriteLine($"Disponível para trabalho: {estaDisponivel}");

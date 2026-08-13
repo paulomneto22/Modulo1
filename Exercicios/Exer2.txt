@@ -1,0 +1,6 @@
+﻿double preco1 = 10.0;
+double preco2 = 20.0;
+double preco3 = 30.0;
+double valorTotal = preco1 + preco2 + preco3;
+
+Console.WriteLine("valorTotal: " + valorTotal);
