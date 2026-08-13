@@ -1,0 +1,11 @@
+﻿string senhaCorreta = "aulaCsharp";
+string senhaDigitada = "aulaCsharp";
+
+if (senhaCorreta == senhaDigitada)
+{
+    Console.WriteLine("Senha correta!");
+}
+else
+{
+    Console.WriteLine("Senha incorreta!");
+}   
